@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: TheChaiCorner
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ChaiCorner
+      database: ChaiCorner
+
+app:
+  jwt:
+    secret: verySecretChangeThisToEnvVar
+    expiration-ms: 86400000
+
+server:
+  port: 8080
